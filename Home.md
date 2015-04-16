@@ -1,4 +1,4 @@
-Welcome to the home-app
+Welcome to the home-app.  I am a [famous app](http://mobile.nytimes.com/2015/04/15/upshot/fighting-homelessness-one-smartphone-at-a-time.html) now!
 
 [Sign-in Interface Change Doc](https://docs.google.com/document/d/1YJRXKvUNqLP37udXwsY46F_6uGtscDiqJ5oMOpJLPZ4/edit?usp=sharing)
 
