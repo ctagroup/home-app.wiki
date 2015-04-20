@@ -1,6 +1,6 @@
 Welcome to the home-app.
 
-[Sign-in Interface Change Doc](https://docs.google.com/document/d/1YJRXKvUNqLP37udXwsY46F_6uGtscDiqJ5oMOpJLPZ4/edit?usp=sharing) [diagram](\(https://github.com/ctagroup/home-app/blob/master/doc/sign-in_redesign.jpg\))
+[Sign-in Interface Change Doc](https://docs.google.com/document/d/1YJRXKvUNqLP37udXwsY46F_6uGtscDiqJ5oMOpJLPZ4/edit?usp=sharing) [diagram]((https://github.com/ctagroup/home-app/blob/master/doc/sign-in_redesign.jpg))
 
 [Staging Website](https://staging.ctagroup.org/SurveySite/)
 
