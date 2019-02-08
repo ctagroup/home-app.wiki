@@ -388,8 +388,6 @@ When `any` or `all` rule is used it has a list of conditions. For example:
           - 1
 ```
 
-```
-
 `isset`: evaluates to true if an expression has a value. Example conditions:
 
 ```
