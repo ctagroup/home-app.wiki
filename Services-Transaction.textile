@@ -14,7 +14,7 @@ Agency A sends Referral
 ***
 
 Case management functionality 
-* * **Goal,>** attain employment, 
+**Goal,>** attain employment, 
 **milestones> **things that lead of to each goal. 
 **Case notes>** plain text information on what is going on 
 Document uploaded.
