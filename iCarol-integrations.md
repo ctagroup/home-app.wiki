@@ -5,7 +5,7 @@ Optional Phase 2: (capabilities not yet available) Create new functionality for 
 Project 2: Contact sharing for interactions and profiles
 Phase 1: Home App exports daily contacts to be imported into iCarol.
 Optional Phase 1.1: (capabilities not yet available) Home App searches iCarol Caller profiles/Helpseekers that match clientele Home App is currently processing
-Phase 2: iCarol to dispatch/post the original call report, and any related call reports back to Home App when submitted for ongoing updates/outcomes.
+Phase 2: iCarol to dispatch/post the original call report, and any related call reports back to Home App when submitted for ongoing updates/outcomes.
 
 
 
