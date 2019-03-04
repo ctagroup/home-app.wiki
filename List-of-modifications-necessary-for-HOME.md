@@ -17,20 +17,75 @@ Currently Delete only deletes user from HOME Database does not delete from HSlyn
 ### User Agency Support
  There needs to be a way to group users by an “Agency” this would be the name of the organization to which they belong. An Agency level Admin would be able to 
 
-|Project Group 1  |      |  Project Group 2|
-|----------|:-------------:|------:|
-|Organization LOG: Has projects: Project 1(R/W)
-Survey A
-Survey B
-Project 2(R/W)
-Survey A
-Project 3(R)
-Project 4(R)
-And users:
-Bob
- |    |      |
-|     |      |    |
-|     |      |     |
+<table>
+  <tbody>
+    <tr>
+      <th>Project Group 1</th>
+      <th></th>
+      <th>Project Group 2</th>
+    </tr>
+    <tr>
+      <td>Organization LOG:</td>
+      <td>Organization Foo:</td>
+      <td>Organization Bar:</td>
+    </tr>
+    <tr>
+      <td>Has projects:</td>
+      <td>Has projects:</td>
+      <td>Has projects:</td>
+    </tr>
+    <tr>
+      <td>1. Project 1(R/W)
+      <ul>
+          <li>a. Survey A</li>
+          <li>b. Survey B</li>
+ </ul>
+      </td>
+      <td>1. Project 3 (R/W)
+      <ul>
+          <li>a. Survey A</li>
+ </ul>
+      </td>
+      <td>1.Project 5 (R/W)</td>
+       </tr>
+ <td>Project 2(R/W)
+      <ul>
+          <li>a. Survey A</li>
+ </ul>
+      </td>
+      <td>2. Project 4 (R/W)
+      <ul>
+          <li>a. Survey B</li>
+ </ul>
+      </td>
+      <td>2.Project 6 (R/W)</td>
+       <tr>
+      <td>3. Project 3(R)</td>
+      <td>3. Project 1(R)</td>
+      <td>And users
+ <ul>
+          <li>1. Joe</li>
+ </ul>
+</td>
+    </tr>
+ <tr>
+      <td>4. Project 4(R)</td>
+      <td>4. Project 2 (R)</td>
+       <td></td>
+    </tr>
+ <tr>
+      <td>And users:
+<ul>
+          <li>1.Bob</li>
+ </ul>
+</td>
+      <td>And users: 
+<ul>
+          <li>1. Alice</li>
+ </ul>
+</td>
+      <td></td>
+</table> 
 
 1. Each organization within a project group gets R access to all the data in the projects in the group
 The organization that has created a project gets R/W access to the data in the own project
@@ -67,4 +122,7 @@ HOME Maintains Release of information group when posting ROI to Hslynk submits f
 ### Case management
 
 ### Service Tracking 
+
+
+
 
