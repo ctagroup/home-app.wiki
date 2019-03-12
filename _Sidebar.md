@@ -10,3 +10,4 @@
 * [Services Transaction](https://github.com/ctagroup/home-app/wiki/Services-Transaction)
 
 **Archive**
+* [Diagram of Home](https://github.com/ctagroup/home-app/wiki/Diagram---was-the-home-page-before)
