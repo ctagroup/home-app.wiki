@@ -1,15 +1,15 @@
 # Introduction
 
-To create a new survey, navigate to https://home.ctagroup.org/surveys and click on New Survey:
+To create a new survey, navigate to https://home.ctagroup.org/surveys and click on** New Survey:**
 
-[[ TODO: image ]]
-
+![](https://github.com/ctagroup/home-app/blob/master/Pictures%20for%20Wiki/Surveys.png)
 When creating a survey, you need to specify it’s title (text) and a survey definition, which contains survey elements (questions, sections, etc.) and survey logic. A survey definition must be in a valid YAML format.
 
-[[ TODO: image ]]
+![](https://github.com/ctagroup/home-app/blob/master/Pictures%20for%20Wiki/Surveys2.png)
 
 When working with surveys, it’s convenient to open 2 browser windows: the first one with the survey preview, and the other one with the editor. Each time you hit the Submit button, the preview will be updated automatically:
 
+![](https://github.com/ctagroup/home-app/blob/master/Pictures%20for%20Wiki/Home.png)
 
 Let’s create a basic survey with a single question:
 
@@ -105,13 +105,13 @@ Properties: `title`, `text`, `category`, `options`, `refusable`, `mask`
 
 `choices`: (required for choice category), can be a list of strings, or object with key-value pairs
 
-`refusable`: set to true, if client can refuse this question. Question value will be `Refused`. If you need to set different refuse value, you can set as a value of refusable property, i.e. `refusable: 80` will set 80 as a response value for this question.
+`refusable`: set to true , if client can refuse this question. Question value will be `Refused`. If you need to set different refuse value, you can set as a value of refusable property, i.e. `refusable: 80` will set 80 as a response value for this question.
 
-[[ TODO: image ]]
+![](https://github.com/ctagroup/home-app/blob/master/Pictures%20for%20Wiki/Choice%20question.png)
 
 `other`: set to true, if client can specify custom value for choice question. If you need to display different placeholder for the `Other` option, you can set it to a value of other property, i.e. `other: Your answer` will display `Your answer` as a placeholder.
 
-[[ TODO: image ]]
+![](https://github.com/ctagroup/home-app/blob/master/Pictures%20for%20Wiki/Choice%20question2.png)
 
 `values[id]` - will hold value for a question
 `props[id].skip` - will disable this question
@@ -217,8 +217,8 @@ items:
 
 In `item1` text `{{variables.score1}}` is evaluated to 1 and `{{variables.score2}}` to 2. You can use variables to check for conditions (i. e. if question has a particluar value) and you can use them is actions (set item visibility according to a value of a variable)
 
-[[ TODO: image ]]
 
+![](https://github.com/ctagroup/home-app/blob/master/Pictures%20for%20Wiki/Your%20scores.png)
 # Expression evaluation
 
 In many places, i.e. in text items, rule conditions and actions you can use expression evaluation to get the value of a question, variable, or other object (i.e. a client). The following example illustrates how to get display currently surveyed client name:
