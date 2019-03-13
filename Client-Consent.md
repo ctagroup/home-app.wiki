@@ -38,7 +38,8 @@ Agency1, in cg1 and cg2, with p1
 
 Current user can switch projects and agencies based on agency membership and member-project access grid:
 
-ADD ![](ScreenShot of Where to change Agencies)[[ TODO: image ]]
+![](home-app/Pictures for Wiki/Member project access grid.png)
+
 
 member-project access grid:
 
