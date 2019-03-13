@@ -3,7 +3,9 @@ An HMIS Enrollment  at the most basic level records assistance provided to a cli
 
 There are things to note, all enrollments must collect Universal Data elements. 
 
-![](DATA ELEMENT IMAGE)
+![](https://github.com/ctagroup/home-app/blob/master/Pictures%20for%20Wiki/Data%20Element1.PNG)
+![](https://github.com/ctagroup/home-app/blob/master/Pictures%20for%20Wiki/DataElement2.PNG)
+![](https://github.com/ctagroup/home-app/blob/master/Pictures%20for%20Wiki/DataElement3.PNG)
 
 There are different Enrollment types depending on the funding source for the project, these are RHY, SSVF PATH, CoC and Enrollment Types questions are further managed based on the project type, so a CoC Permanent housing project has different requirements than an RHY Emergency Shelter Project.
 An enrollment record must contain the Start Date, EnrollmentID Exit Date, Houshold ID(for families) and the required data elements . HSlynk handles these by using different APIs for them.
