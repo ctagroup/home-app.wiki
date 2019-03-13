@@ -38,18 +38,18 @@ Agency1, in cg1 and cg2, with p1
 
 Current user can switch projects and agencies based on agency membership and member-project access grid:
 
-![](home-app/Pictures for Wiki/Member project access grid.png)
-
+![](https://github.com/ctagroup/home-app/blob/master/Pictures%20for%20Wiki/Member%20project%20access%20grid.png)
 
 member-project access grid:
 
-[[ADD ![](AGENCIES)]][[ TODO: image ]]
+![](https://github.com/ctagroup/home-app/blob/master/Pictures%20for%20Wiki/Agencies.png)
 
 Given** current user **and **active project**, we know **active agency** (agency that has active project) and **active consent groups** (consent groups which include active agency).
 
-ADD ![](Consent Group)[[ TODO: image ]]
+![](https://github.com/ctagroup/home-app/blob/master/Pictures%20for%20Wiki/Consent%20Groups.png)
 
 New consent group has “new” status. If there are any consents that are associated with a consent group, then cg status is “active”. If there are any consents that are associated with a consent group but all of them are expired (endDate < now), then status is “expired”. Only new consent group can be edited, otherwise it is impossible to edit CG, i.e. change agencies.
+
 
 FUTURE: track new version of consent groups:
 If agency is already part of consentrgoup1 allow view, edit require new consent sigature
