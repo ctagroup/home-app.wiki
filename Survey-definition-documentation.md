@@ -235,6 +235,9 @@ In general, you can access all data visible in suervey debug tool:
 - Variables: i.e. `variables.someVariable`
 - Question values: i.e. `values.questionId`
 - Client information: i.e. `client.name`
+- User information: i.e. `user.fullName`
+- Project information
+- Enrollment information
 
 Note that you can apply reducers to expressions, i.e. `client.dob:age` will return client’s age (see reducers for a reference).
 
@@ -466,3 +469,58 @@ Some other examples:
  - [set, 'parent1.age', 'client.dob:age']
 ```
 
+# Contextual data
+
+When surveying a client, a survey logic has access to contextual data: `client`, `user`, `project`, `enrollmentInfo`. You can use this data to display certain information using `text` items or use it in survey logic (i.e. to display information for a specific gender). Use suervey debug tool to access all available contextual information.
+
+# Default answers
+
+When creating a survey, some of the responses can be prepopulated with initial data. To do so, you should add `initialValues` to survey definition with keys corresponding to question ids and values corresponding to prepopulated answers. For example:
+
+```
+variables: {}
+initialData:
+  question1: John
+  question2: user.fullName
+items:
+  - id: question1
+    type: question
+    title: What is your name?
+    category: text
+  - id: question2
+    type: question
+    title: Interviewer name
+    category: text
+```
+
+would result in setting the first answer as `John` and a second answer as the current user's name. Not that, initial values are ignored when editing an existing survey.
+
+# Handling duplicated keys in choice question
+
+It is convenient to use choice keys for scoring purposes. For example, in `question1` a score of 1 for *Yes*, and 0 for *No* (see below). In some cases, multiple choices can have the same score. In such a case, a choice key can be prefixed with a letter (see `question2`), and `:digits` reducer can be used to extract the score from the selected option (see `totalScore`)
+
+```
+items:
+  - id: question1
+    type: question
+    title: First question
+    category: choice
+    options:
+      - 1|Yes
+      - 0|No
+  - id: question2
+    type: question
+    title: First question
+    category: choice
+    options:
+      - a1|Yes
+      - b0|No
+      - c0|'Don't know/Refused'
+  - id: totalScore
+    type: score
+    text: Total score
+    score: variables.total
+    rules:
+      - always:
+          - [sum, total, values.question1, values.question2:digits ]
+```
