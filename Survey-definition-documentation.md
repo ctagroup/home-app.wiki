@@ -471,7 +471,7 @@ Some other examples:
 
 # Contextual data
 
-When surveying a client, a survey logic has access to contextual data: `client`, `user`, `project`, `enrollmentInfo`. You can use this data to display certain information using `text` items or use it in survey logic (i.e. to display information for a specific gender). Use suervey debug tool to access all available contextual information.
+When surveying a client, a survey logic has access to contextual data: `client`, `user`, `project`, `enrollmentInfo`. You can use this data to display certain information using `text` items or use it in survey logic (i.e. to display information for a specific gender). Use survey debug tool to access all available contextual information.
 
 # Default answers
 
@@ -493,11 +493,11 @@ items:
     category: text
 ```
 
-would result in setting the first answer as `John` and a second answer as the current user's name. Not that, initial values are ignored when editing an existing survey.
+would result in setting the first answer as `John` and a second answer as the current user's name. Note that initial values are ignored when editing an existing survey.
 
 # Handling duplicated keys in choice question
 
-It is convenient to use choice keys for scoring purposes. For example, in `question1` a score of 1 for *Yes*, and 0 for *No* (see below). In some cases, multiple choices can have the same score. In such a case, a choice key can be prefixed with a letter (see `question2`), and `:digits` reducer can be used to extract the score from the selected option (see `totalScore`)
+It is convenient to use choice keys for scoring purposes. For example, in `question1` a score of 1 is set for *Yes*, and 0 for *No* (see below). In some cases, multiple choices can have the same score but the keys must be unique. To overcome this limitation, a choice key can be prefixed with a letter (as in `question2`), and `:digits` reducer can be used to extract the score from the selected option (see `totalScore`).
 
 ```
 items:
